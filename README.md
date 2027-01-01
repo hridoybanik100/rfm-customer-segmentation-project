@@ -2,7 +2,7 @@
 
 I grouped the customers of a UK online gift shop by how they buy, so the shop can treat each group differently.
 
-I first learned K-means clustering in the Ostad Data Science course in 2023. In this project, I went back to that class example and redid it on the raw data. I added data cleaning, a log transform, a second way to choose the number of clusters, and a business reading of the results.
+I first learned K-means clustering in the Ostad Data Science course in 2023. In this project, I went back to that class example and redid it on the raw data. I added data cleaning, a log transform, a second way to choose the number of clusters, and a business reading of the results. I used an AI assistant to plan which steps to add to the class method and to help with the code. I ran every step, checked the outputs, and wrote the findings myself.
 
 ## The data
 
